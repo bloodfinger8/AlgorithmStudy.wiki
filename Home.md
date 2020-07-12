@@ -1,1 +1,3 @@
-Welcome to the AlgorithmStudy wiki!
+### 1주차
+01. 검색 알고리즘 (양재우) [wiki page 링크 넣어주세요]
+02. 스택과 큐 (현정민) [wiki page 링크 넣어주세요]
