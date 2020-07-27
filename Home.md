@@ -5,5 +5,5 @@
 [05. 재귀 알고리즘(장지수)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/5.-%EC%9E%AC%EA%B7%80) <br>
 [06. 정렬(김현희)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/6.-%EC%A0%95%EB%A0%AC) 
 ### 3주차 발표 자료
-[07. 정렬 (양재우)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/3.-%EA%B2%80%EC%83%89) <br>
+[07. 정렬 (양재우)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/7.-%EC%A7%91%ED%95%A9) <br>
 [08. 문자열 검색 (현정민)]( ) <br>
