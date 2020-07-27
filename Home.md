@@ -6,4 +6,4 @@
 [06. 정렬(김현희)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/6.-%EC%A0%95%EB%A0%AC) 
 ### 3주차 발표 자료
 [07. 집합 (양재우)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/7.-%EC%A7%91%ED%95%A9) <br>
-[08. 문자열 검색 (현정민)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/8.-%EB%AC%B8%EC%9E%90%EC%97%B4-%EA%B2%80%EC%83%89) <br>
+[08. 문자열 검색 (현정민&양재우)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/8.-%EB%AC%B8%EC%9E%90%EC%97%B4-%EA%B2%80%EC%83%89) <br>
