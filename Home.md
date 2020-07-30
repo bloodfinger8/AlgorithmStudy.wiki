@@ -1,7 +1,11 @@
-### 3. [검색(양재우)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/3.-%EA%B2%80%EC%83%89)
-### 4. 스택과 큐(현정민)
-### 5. 재귀(정지수)
-### 6 .정렬(김현희)
-### 7 .집합(양재우)
-### 8 문자열검색(양재우 & 현정민)
-### 면접질문 정리
+## 1주차
+### [3. 검색(양재우)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/3.-%EA%B2%80%EC%83%89)
+### [4. 스택과 큐(현정민)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/4.-%EC%8A%A4%ED%83%9D%EA%B3%BC-%ED%81%90)
+## 2주차
+### [5. 재귀(정지수)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/5.-%EC%9E%AC%EA%B7%80)
+### [6. 정렬(김현희)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/6.-%EC%A0%95%EB%A0%AC)
+## 3주차
+### [7. 집합(양재우)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/7.-%EC%A7%91%ED%95%A9)
+### [8. 문자열검색(양재우 & 현정민)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/8.-%EB%AC%B8%EC%9E%90%EC%97%B4-%EA%B2%80%EC%83%89)
+## 면접질문 정리본
+### [면접질문 정리](https://github.com/bloodfinger8/AlgorithmStudy/wiki/%EB%A9%B4%EC%A0%91%EC%A7%88%EB%AC%B8-%EC%A0%95%EB%A6%AC)
