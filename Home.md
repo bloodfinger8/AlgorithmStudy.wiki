@@ -1,4 +1,4 @@
-### # 3. 검색(양재우)
+### 3. [검색(양재우)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/3.-%EA%B2%80%EC%83%89)
 ### 4. 스택과 큐(현정민)
 ### 5. 재귀(정지수)
 ### 6 .정렬(김현희)
