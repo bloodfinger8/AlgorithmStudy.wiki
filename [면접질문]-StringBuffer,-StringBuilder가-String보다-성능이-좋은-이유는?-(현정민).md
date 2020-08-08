@@ -35,4 +35,6 @@ a = a + b;
 이전의 a가 참조하던 공간은 무용지물이 되고 후에 가비지 컬렉션에 의해 처리된다. 문자열 연산이 많을 수록 String을 사용하는 것이 비효율적이다.<br/>
 <br/>
 
-StringBuffer, StringBuiler 클래스는 append()메소드를 사용하여 남아있는 공간에 문자열이 들어갈 크기가 있다면 그대로 삽입한다.
+StringBuffer, StringBuiler 클래스는 append()메소드를 사용하여 남아있는 공간에 문자열이 들어갈 크기가 있다면 그대로 삽입한다. 
+
+![참조](https://cjh5414.github.io/why-StringBuffer-and-StringBuilder-are-better-than-String/)
