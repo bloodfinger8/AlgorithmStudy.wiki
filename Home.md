@@ -8,6 +8,6 @@
 ### [7. 집합(양재우)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/7.-%EC%A7%91%ED%95%A9)
 ### [8. 문자열검색(양재우, 현정민)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/8.-%EB%AC%B8%EC%9E%90%EC%97%B4-%EA%B2%80%EC%83%89)
 ## 4주차
-### [9. 리스트(현정민,정지수)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/9.-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
+### [9. 리스트(현정민,장지수)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/9.-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 ## 면접질문 정리본
 ### [면접질문 정리](https://github.com/bloodfinger8/AlgorithmStudy/wiki/%EB%A9%B4%EC%A0%91%EC%A7%88%EB%AC%B8-%EC%A0%95%EB%A6%AC)
