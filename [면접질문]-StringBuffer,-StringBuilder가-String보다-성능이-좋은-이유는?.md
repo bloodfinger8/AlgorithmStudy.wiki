@@ -37,4 +37,4 @@ a = a + b;
 
 StringBuffer, StringBuiler 클래스는 append()메소드를 사용하여 남아있는 공간에 문자열이 들어갈 크기가 있다면 그대로 삽입한다. 
 
-![참조](https://cjh5414.github.io/why-StringBuffer-and-StringBuilder-are-better-than-String/)
+![참조](https://ifuwanna.tistory.com/221)
