@@ -12,7 +12,7 @@
 ### [9-2. 리스트(장지수)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/9.-%EB%A6%AC%EC%8A%A4%ED%8A%B8(2))
 ## 5주차
 ### [10. 트리]()
-### [11. 해시]()
+### [11. 해시(양재우)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/11.-%ED%95%B4%EC%8B%9C)
 ### [12. DFS(현정민)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/12.-DFS)
 
 ## 면접질문 정리본
