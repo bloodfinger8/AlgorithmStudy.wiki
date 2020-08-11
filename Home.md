@@ -10,5 +10,10 @@
 ## 4주차
 ### [9. 리스트(현정민)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/9.-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 ### [9-2. 리스트(장지수)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/9.-%EB%A6%AC%EC%8A%A4%ED%8A%B8(2))
+## 5주차
+### [10. 트리]()
+### [11. 해시]()
+### [12. DFS(현정민)]()
+
 ## 면접질문 정리본
 ### [면접질문 정리](https://github.com/bloodfinger8/AlgorithmStudy/wiki/%EB%A9%B4%EC%A0%91%EC%A7%88%EB%AC%B8-%EC%A0%95%EB%A6%AC)
