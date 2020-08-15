@@ -13,7 +13,7 @@
 ## 5주차
 ### [10. 트리]()
 ### [11. 해시(양재우)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/11.-%ED%95%B4%EC%8B%9C)
-### [12. DFS/BFS(현정민)](https://github.com/bloodfinger8/AlgorithmStudy/wiki/12.-DFS)
+### [12. DFS/BFS(현정민)]https://github.com/bloodfinger8/AlgorithmStudy/wiki/12.-DFS-BFS)
 
 ## 면접질문 정리본
 ### [면접질문 정리](https://github.com/bloodfinger8/AlgorithmStudy/wiki/%EB%A9%B4%EC%A0%91%EC%A7%88%EB%AC%B8-%EC%A0%95%EB%A6%AC)
