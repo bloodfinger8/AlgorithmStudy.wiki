@@ -19,4 +19,4 @@
 ### [면접질문 정리](https://github.com/bloodfinger8/AlgorithmStudy/wiki/%EB%A9%B4%EC%A0%91%EC%A7%88%EB%AC%B8-%EC%A0%95%EB%A6%AC)
 
 ## 문제리스트
-https://github.com/bloodfinger8/AlgorithmStudy/wiki/%EB%A9%B4%EC%A0%91%EC%A7%88%EB%AC%B8-%EC%A0%95%EB%A6%AC
+https://github.com/bloodfinger8/AlgorithmStudy/wiki/%EB%AC%B8%EC%A0%9C%EB%A6%AC%EC%8A%A4%ED%8A%B8
